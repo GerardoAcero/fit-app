@@ -1,0 +1,24 @@
+const express = require('express');
+const router = express.Router();
+const {
+  getCompanies,
+  getCompany,
+  createCompany,
+  updateCompany,
+  deleteCompany
+} = require('../controllers/company.controller');
+const { protect } = require('../middleware/auth');
+const { authorize } = require('../middleware/role');
+
+router.use(protect);
+
+router.route('/')
+  .get(getCompanies)
+  .post(authorize('admin'), createCompany);
+
+router.route('/:id')
+  .get(getCompany)
+  .put(authorize('admin'), updateCompany)
+  .delete(authorize('admin'), deleteCompany);
+
+module.exports = router;

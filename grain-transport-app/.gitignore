@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+
+# Build outputs
+build/
+*.apk
+*.aab
+*.ipa
+*.app
+
+# Environment
+.env
+.env.local
+.env.production
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
+
+# MongoDB
+*.lock
+
+# Python
+__pycache__/
+*.pyc

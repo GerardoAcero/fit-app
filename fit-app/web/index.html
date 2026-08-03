@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html class="light" lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Fit App</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <h1 class="brand" id="btn-brand" title="Inicio" style="cursor:pointer">Fit App</h1>
+    <button class="icon-btn" id="btn-account" title="Perfil">
+      <svg viewBox="0 0 24 24" width="24" height="24"><path fill="currentColor" d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm0 2c-3.3 0-7 1.6-7 4v2h14v-2c0-2.4-3.7-4-7-4z"/></svg>
+    </button>
+  </div>
+</header>
+
+<nav class="topnav">
+  <div class="topnav-inner" id="nav">
+    <button class="nav-btn active" data-view="inicio">Inicio</button>
+    <button class="nav-btn" data-view="diario">Diario</button>
+    <button class="nav-btn" data-view="medir">Medir</button>
+    <button class="nav-btn" data-view="progreso">Progreso</button>
+    <button class="nav-btn" data-view="ejercicios">Ejercicios</button>
+    <button class="nav-btn" data-view="perfil">Perfil</button>
+  </div>
+</nav>
+
+<main class="main" id="app"></main>
+
+<div id="modal-root"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
